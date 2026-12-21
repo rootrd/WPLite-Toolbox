@@ -1,0 +1,23 @@
+{
+  "src": [
+    "pages/Start",
+    "pages/Calc",
+    "pages/Mail",
+    "pages/Calendar",
+    "pages/Files",
+    "pages/VideoPlayer",
+    "pages/Cortana",
+    "pages/PhoneBook",
+    "pages/Settings",
+    "pages/About",
+    "pages/Clock",
+    "pages/Weather",
+    "pages/Photos",
+    "pages/Music",
+    "pages/Messages",
+    "pages/Dialer",
+    "pages/ActionCenter",
+    "pages/People",
+    "pages/Widgets"
+  ]
+}

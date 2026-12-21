@@ -1,0 +1,9 @@
+export const WP_ACCENT: string = '#0078D7';
+export const WP_BG: string = '#000000';
+export const WP_TILE: string = '#1F1F1F';
+export const WP_TILE_DARK: string = '#141414';
+export const WP_TEXT: string = '#FFFFFF';
+export const WP_SUB: string = '#A6A6A6';
+export const WP_DIM: string = '#6B6B6B';
+export const WP_GAP: number = 8;
+export const WP_PAD: number = 16;

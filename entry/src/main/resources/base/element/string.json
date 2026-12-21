@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "WPLite 工具箱"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "WPLite 工具箱"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "工具箱"
+    },
+    {
+      "name": "mic_reason",
+      "value": "使用麦克风听你问小娜问题"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# HarmonyOS / hvigor build output & caches
+.hvigor/
+**/build/
+oh_modules/
+**/oh_modules/
+*.hap
+*.app
+local.properties
+.idea/
+.DS_Store
+*.local

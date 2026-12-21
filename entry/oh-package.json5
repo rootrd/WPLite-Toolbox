@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Microsoft Calculator for HarmonyOS",
+  "main": "",
+  "author": "rootrd",
+  "license": "MIT",
+  "dependencies": {}
+}

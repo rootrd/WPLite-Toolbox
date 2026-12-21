@@ -1,0 +1,8 @@
+{
+  "modelVersion": "26.0.0",
+  "description": "Microsoft Calculator port for HarmonyOS",
+  "dependencies": {
+  },
+  "devDependencies": {
+  }
+}
